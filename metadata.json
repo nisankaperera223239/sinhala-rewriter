@@ -1,0 +1,4 @@
+{
+  "name": "Sinhala to English Rewriter",
+  "description": "A simple application that uses Gemini AI to rewrite Sinhala text into natural, fluent English, capturing the original meaning and emotion rather than providing a direct translation."
+}
